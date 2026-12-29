@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Amine Laadhar</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Amine Laadhar</h1>
+        <p>Étudiant en génie informatique</p>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="parcours.html">Parcours académique</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="stages.html">Stages</a></li>
+                <li><a href="evenements.html">Formations</a></li>
+                <li><a href="matieres.html">Matières</a></li>
+                <li><a href="passions.html">Passions</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="temoignage.html">Témoignage</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="contact">
+            <h2>Contactez-moi</h2>
+
+            <p>
+                Vous souhaitez me contacter pour une question,
+                une collaboration ou une opportunité ?
+                Remplissez le formulaire ci-dessous.
+            </p>
+
+            <form action="mailto:VOTRE_ADRESSE_EMAIL" method="post"
+                  enctype="text/plain">
+
+                <label for="nom">Nom :</label>
+                <input type="text" id="nom" name="nom" required>
+
+                <br><br>
+
+                <label for="prenom">Prénom :</label>
+                <input type="text" id="prenom" name="prenom" required>
+
+                <br><br>
+
+                <label for="email">Adresse email :</label>
+                <input type="email" id="email" name="email" required>
+
+                <br><br>
+
+                <label for="sujet">Sujet :</label>
+                <input type="text" id="sujet" name="sujet" required>
+
+                <br><br>
+
+                <label for="message">Votre message :</label>
+                <br>
+                <textarea id="message" name="message"
+                          rows="6" cols="40" required></textarea>
+
+                <br><br>
+
+                <button type="submit">Envoyer le message</button>
+                <button type="reset">Effacer</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Amine Laadhar</p>
+    </footer>
+
+</body>
+</html>
